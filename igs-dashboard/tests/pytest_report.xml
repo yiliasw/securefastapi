@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="2.576" timestamp="2026-12-06T01:31:11.121594-05:00" hostname="DESKTOP-R47CBDN"><testcase classname="test_api" name="test_unauthorized_access" time="0.005" /><testcase classname="test_api" name="test_users_me" time="0.234" /><testcase classname="test_api" name="test_get_single_tract" time="0.195"><failure message="assert 404 == 200&#10; +  where 404 = &lt;Response [404 Not Found]&gt;.status_code">def test_get_single_tract():
+        headers = get_auth_headers()
+        res = client.get("/tracts/06037102107", headers=headers)
+&gt;       assert res.status_code == 200
+E       assert 404 == 200
+E        +  where 404 = &lt;Response [404 Not Found]&gt;.status_code
+
+test_api.py:29: AssertionError</failure></testcase></testsuite></testsuites>
